@@ -1,0 +1,27 @@
+{
+  "accounts": [
+    {
+      "active": true,
+      "profile": {
+        "capes": [],
+        "id": "10dd3c33782a3e91a0fadc747b02404d",
+        "name": "school_PC",
+        "skin": {
+          "id": "",
+          "url": "",
+          "variant": ""
+        }
+      },
+      "type": "Offline",
+      "ygg": {
+        "extra": {
+          "clientToken": "5f7db824310c2ddeec6130cde198fd12",
+          "userName": "school_PC"
+        },
+        "iat": 0,
+        "token": "0"
+      }
+    }
+  ],
+  "formatVersion": 3
+}

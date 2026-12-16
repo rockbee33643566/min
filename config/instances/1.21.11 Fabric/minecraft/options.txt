@@ -1,0 +1,3 @@
+lang:ru_ru
+fullscreen:true
+renderDistance:8
